@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="Images/bookmark-icon.jpg" type="image/png">
+    <title>Bookmark</title>
+
+    <!-- ^^*google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+
+    <!-- ^^*css files links -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <!-- CSS SweetAlert -->
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="bigDiv pt-1 pb-5">
+        <div class="container text-center">
+            <h1 class="text-capitalize text-center my-5 position-relative d-inline-block">bookmarker</h1>
+        </div>
+
+        <div class="container divForm position-relative">
+
+            <div class="row">
+
+                <h2 class="text-center py-4"><i class="fa-solid fa-bookmark leftH2"></i> Bookmark your favorite sites <i
+                        class="fa-solid fa-bookmark rightH2"></i></h2>
+                <form>
+                    <div class="form-group mb-4">
+                        <label for="siteName" class="mb-2 text-capitalize "><i class="fa-solid fa-book-bookmark"></i>
+                            site
+                            name</label>
+                        <input type="text" class="form-control" id="siteName" aria-describedby="emailHelp"
+                            placeholder="Bookmark Name" oninput="validationInputs(this)">
+                    </div>
+
+                    <div class="form-group mb-4">
+                        <label for="siteLink" class="mb-2 text-capitalize"><i class="fa-solid fa-link"></i> site
+                            URL</label>
+                        <input type="url" class="form-control" id="siteLink" placeholder="Website URL"
+                            oninput="validationInputs(this)">
+                    </div>
+
+                    <button type="button" class="btn mb-4 m-auto d-block" id="btnSubmit"
+                        onclick="submitToAdd()">Submit</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="container mt-4 table-class mb-1">
+            <div class="row">
+                <table class="table text-center mb-4">
+                    <thead>
+                        <tr>
+                            <th scope="col">Index</th>
+                            <th scope="col">Website Name</th>
+                            <th scope="col">Visit</th>
+                            <th scope="col">Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="myTbody">
+                        <tr>
+                            <th scope="row">1</th>
+                            <td>Mark</td>
+                            <td><button type="button" class="btn " id="btnVisit"><i class="fa-solid fa-eye"></i>
+                                    Visit</button> </td>
+                            <td><button type="button" class="btn" id="btnDelete"><i
+                                        class="fa-solid fa-trash-can"></i>Delete</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- JS SweetAlert-->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/index.js"></script>
+
+</body>
+
+</html>
